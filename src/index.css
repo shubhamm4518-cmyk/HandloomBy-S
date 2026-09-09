@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-50: #FAF9F6;
+  --color-brand-100: #F3EFE9;
+  --color-brand-200: #E5E1D8;
+  --color-brand-300: #C9C2B5;
+  --color-brand-400: #A6998E;
+  --color-brand-500: #8B735B;
+  --color-brand-600: #78624E;
+  --color-brand-700: #5A4638;
+  --color-brand-800: #423328;
+  --color-brand-900: #2D241E;
+  --color-brand-950: #1B1512;
+
+  --color-accent-50: #F5F6F1;
+  --color-accent-100: #E8EAE0;
+  --color-accent-200: #D2D6C0;
+  --color-accent-300: #B4BC9B;
+  --color-accent-400: #939D76;
+  --color-accent-500: #747F57;
+  --color-accent-600: #5D6645;
+  --color-accent-700: #484F36;
+  --color-accent-800: #353A28;
+  --color-accent-900: #24271B;
+  --color-accent-950: #141610;
+}
+
+/* Base custom styles */
+body {
+  background-color: var(--color-brand-50);
+  color: var(--color-brand-900);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Custom Scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-50);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-200);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-300);
+}

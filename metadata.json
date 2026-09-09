@@ -1,0 +1,6 @@
+{
+  "name": "HandloomByShravani",
+  "description": "A premium, professional, and mobile-friendly e-commerce website for a bespoke handcrafted crochet business, featuring custom keychains, hair accessories, cute amigurumi charms, and everlasting floral bouquets, complete with reviews, cart/wishlist management, direct WhatsApp ordering, and administrative controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
